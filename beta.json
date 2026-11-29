@@ -1,6 +1,6 @@
 {
-  "version": "1.9.1-beta.8",
-  "notes": "1.9.1 beta 8:\n- Payout screen for collecting house fees: iPad House Fees tab, PAYOUT lists the unpaid girls; tap one for her house fee broken down and PAID. Turn it on in Admin > Settings > House fees; who gets it: Permissions > Payout screen.\n- Also since beta 3: specials and features from the iPad, screens stay awake while the rotation runs, UNDO per person, SKIP ONE ROTATION, past nights' house fees, iCloud Drive backup.",
+  "version": "1.9.1-beta.9",
+  "notes": "1.9.1 beta 9:\n- The House Mom asks a manager to take a girl off: she types why, and a manager OKs it (or not) on an iPad or iPhone. Admin > Permissions decides who asks and who OKs.\n- The House Mom adds girls NOT READY only; a manager, the DJ, Floor Host or Dance Counter taps READY.\n- No STILL NOT READY pop-up on the DJ screen (the House Mom's iPad has it), and no stray \"Off\" next to iPads connected.\n- Champagne + TIME: the DJ screen just says \"Champagne extended\" (no price).\n- iPad Girls tab: Dances chart. Champagne Edit: change the start time.\n- The log says who pressed NEXT, and why AUTO NEXT held off if it does.",
   "exe": "beta/StageRotation.exe",
-  "sha256": "e308c76ccced742b8d1a75c69c81a01b6338cb7b272086fee016290da2511c17"
+  "sha256": "26cd237b297636d8be52db855038edcfcc862d199b84fa5abdf60a8aebd3680c"
 }
