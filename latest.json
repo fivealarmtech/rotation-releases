@@ -1,6 +1,6 @@
 {
-  "version": "1.9.1-beta.3",
-  "notes": "1.9.1 (beta 3, tested at the club):\n- NOT READY: add a girl who is still getting ready; tap READY when she is. She keeps two times: Time in (came in) and Ready (the late fee goes by it). A reminder after 20 minutes.\n- A girl added during the night joins at the next rotation.\n- Champagne: + TIME is another sale (its own price, payment and split, its own line); Combo payment (cash + funny money).\n- DJ screen: FIX SONG under the set timer, and AUTO NEXT: ON / PAUSED for tonight.\n- House fees show her time in; PAID / UNPAID asks first.",
+  "version": "1.9.1-beta.9",
+  "notes": "1.9.1 (beta 9, tested at the club). New since beta 3:\n- House Mom: asks a manager to take a girl off (she types why; a manager OKs it on an iPad or iPhone), and adds girls NOT READY only (a manager, the DJ, Floor Host or Dance Counter taps READY). Admin > Permissions decides who.\n- UNDO is per person (an Admin's UNDO picks from a list). SKIP ONE ROTATION on every Take off.\n- iPad: Payout screen for house fees, Dances chart on the Girls tab, change a champagne's start time, + SPECIAL / + FEATURE / + AUDITION on the Rotation tab.\n- Screens stay awake while the rotation runs. Past nights' house fees (History tab). Backup to iCloud Drive.\n- DJ screen: no STILL NOT READY pop-up, \"Champagne extended\" without the price.\n- The log says who pressed NEXT, and why AUTO NEXT held off if it does.",
   "exe": "StageRotation.exe",
-  "sha256": "75283de86654465fad4d21882597205e17af00ff39a0552ab5c8949b9270b401"
+  "sha256": "26cd237b297636d8be52db855038edcfcc862d199b84fa5abdf60a8aebd3680c"
 }
