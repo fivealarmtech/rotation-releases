@@ -1,6 +1,6 @@
 # Stage Rotation — Staff Manual
 
-**Sugar Shack · Lake Geneva, WI · for version 1.9**
+**Sugar Shack · Lake Geneva, WI · for version 1.9.1**
 
 Stage Rotation runs the stage rotation, the dance counts, champagne and house fees. This manual is for everyone who uses it. You don't have to read all of it: **find your job below** and read that part.
 
@@ -42,7 +42,8 @@ Everything changes on every screen at the same time. When someone takes a girl o
 | **Set** | A girl's turn on stage: **2 songs**, about 3 minutes each. |
 | **Launch song** | The song that starts a special or a feature (the girls go sell 2 FOR 1s, or the customer gets on stage). |
 | **NEXT** | The DJ presses NEXT when the set is over. Everyone moves up one. |
-| **Off rotation** | Not going up for now. Why: **OFF** (break), **CHAMPAGNE**, **DOING 5** (VIP suite) or **WENT HOME** (done for the night). She keeps her spot until she comes back. |
+| **Off rotation** | Not going up for now. Why: **OFF** (break), **CHAMPAGNE**, **DOING 5** (VIP suite), **WENT HOME** (done for the night) or **SKIP ONE ROTATION** (she sits out her next turn and comes back on by herself). She keeps her spot until she comes back. |
+| **NOT READY** | She's here but still getting ready. She's on tonight's list but not in the rotation until someone presses **READY**. |
 | **BACK ON ROTATION** | She goes back to her spot. |
 | **Feature** | Bachelor, Birthday or Stage dance. It gets its own turn on MAIN. |
 | **Special** | 2 FOR 1, T-shirt or Hat feature, on a girl's turn. The poles go dark for that turn. |
@@ -130,11 +131,17 @@ When her set is over, press **NEXT ▶**. The foot pedal (or the key under NEXT,
 
 ![The song count](img/dj-song-count.jpg)
 
-**With the Virtual DJ link** (the Admin sets it up) the song count follows the songs Virtual DJ really plays: it shows **♪**, and a small green **VDJ** line under the timer says what's playing. A launch song is recognized by its title and isn't counted as one of her songs; a song played after her set is the next girl's first song. If the Admin turned on **NEXT by itself**, NEXT is pressed for you when her last song is over and a new song starts (never during a break or last call). A red **VDJ not connected** line means Virtual DJ isn't answering: the count goes back to the clock until it does. **Virtual DJ missed a song?** Tap the song label under the timer and pick the song that's on now (or **SET OVER**). It keeps counting from there.
+**With the Virtual DJ link** (the Admin sets it up) the song count follows the songs Virtual DJ really plays: it shows **♪**, and a small green **VDJ** line under the timer says what's playing. A launch song is recognized by its title and isn't counted as one of her songs; a song played after her set is the next girl's first song. A red **VDJ not connected** line means Virtual DJ isn't answering: the count goes back to the clock until it does.
+
+**AUTO NEXT** (if the Admin turned it on): when her last song is over and the next song starts, NEXT is pressed for you a couple of seconds later (never during a break or last call). **Just mix into the next girl's song and leave NEXT alone**: if you press NEXT yourself during her last song or the mix, AUTO NEXT has nothing left to do. The **AUTO NEXT: ON** button under the timer pauses it for tonight (**PAUSED**; one tap turns it back on, and it's back on by itself the next night).
+
+**FIX SONG**: the song count is off (Virtual DJ missed a song, or the clock is ahead)? Tap **FIX SONG** (or the song label) under the timer and pick the song that's on now (or **SET OVER**). It keeps counting from there.
 
 ### Oops! UNDO
 
 Press **UNDO**. It tells you what it will take back; press **UNDO** again to say yes. Press it again to go back another step.
+
+**UNDO is yours.** It takes back your own latest change, even if others changed things after you (theirs stay). Changes made at the DJ computer (the screen, the foot pedal and Virtual DJ's AUTO NEXT) are the DJ booth's. A manager on an iPad has their own UNDO for their own changes. An **Admin's** UNDO shows a list of the recent changes to pick from, anyone's.
 
 ![UNDO](img/dj-undo.jpg)
 
@@ -146,6 +153,7 @@ Press the **⋯** next to her name, then why she's coming off:
 - **CHAMPAGNE**: a form opens (see [Champagne](#champagne)).
 - **DOING 5**: a VIP suite. It's added to her count by itself.
 - **WENT HOME**: done for the night.
+- **SKIP ONE ROTATION**: she sits out her next turn and goes back on **by herself** in her same spot for the next rotation. (Not for the girl on stage.)
 
 ![A girl's menu](img/dj-girl-menu.jpg)
 
@@ -169,7 +177,9 @@ She has to come down from DIAMOND or VIP in the middle of her song? Press **Take
 
 ### A girl shows up late
 
-Press **+ ADD GIRLS**, tap her, press **Add**. Brand-new girl? Type her name in the box on the right and press **ADD NEW**. She goes in at the end of tonight's rotation.
+Press **+ ADD GIRLS**, tap her, press **Add**. Brand-new girl? Type her name in the box on the right and press **ADD NEW**. She goes in at the end of tonight's rotation. If her spot would be on stage or on deck right now, she waits: her name says **JOINS NEXT ROTATION** and she goes in at the end of the next rotation by herself.
+
+**Here but still getting ready?** In **+ ADD GIRLS** tap **NOT READY** before **Add**. She's on tonight's list (under **NOT READY** on the right) but not in the rotation yet. When she's ready, press **READY** next to her name: she goes in at the end of this rotation, and that's her time in for the late fee. A girl still NOT READY after 20 minutes is the House Mom's to chase: her iPad reminds her (the DJ screen doesn't).
 
 ![ADD NEW](img/dj-new-girl.jpg)
 
@@ -178,7 +188,7 @@ Press **+ ADD GIRLS**, tap her, press **Add**. Brand-new girl? Type her name in 
 1. **⋯** next to her name, then **CHAMPAGNE**.
 2. Pick how long (30 minutes up to 6 hours).
 3. The price fills in by itself. If she sold it for more, type what she sold it for. It can't be less than the base price.
-4. Tap **Cash** or **Funny money**. Tapping a room is optional.
+4. Tap **Cash**, **Funny money** or **Combo** (part cash, part funny money: type each part and the price is the two added up). Tapping a room is optional.
 5. Press **Start timer**.
 
 ![The champagne form](img/dj-champagne.jpg)
@@ -219,7 +229,7 @@ Press **🔔 LAST CALL** and pick **LAST CALL NOW** (after the girl on stage), *
 
 ![A message](img/dj-message.jpg)
 
-**ROTATION CHANGED**: someone on an iPad changed the rotation. Her name is outlined. Read it and press **GOT IT**.
+**ROTATION CHANGED**: someone on an iPad changed the rotation. Her name is outlined. Read it and press **GOT IT**. When more champagne time is sold on an iPad, it just says **Champagne extended for** her (not the price).
 
 ![A change from an iPad](img/dj-alert.jpg)
 
@@ -241,14 +251,18 @@ Sign in with your PIN as DJ. It opens on the **Rotation** tab with big **NEXT** 
 
 ## For the House Mom
 
-You sign in on an iPad as **House Mom**. You see the girls but not the money.
+You sign in on an iPad or iPhone as **House Mom**. You see the girls but not the money.
 
 ![The House Mom's list](img/ipad-mom.jpg)
 
-- **A girl gets here**: tap **+ ADD GIRLS**, tap her (and anyone else who just got here, in the order they go up), then **Add**. A girl who isn't in the list: type her name, **+ Add to list**.
+- **A girl gets here**: tap **+ ADD GIRLS**, tap her (and anyone else who just got here, in the order they go up), then **Add**. A girl who isn't in the list: type her name, **+ Add to list**. **You add girls as NOT READY**: they're on tonight's list, getting ready. When she's ready, a manager, the DJ, a Floor Host or a Dance Counter presses **READY** and she goes into the rotation (you don't have a READY button).
+- **Still not ready after 20 minutes?** Your iPad flashes **STILL NOT READY** with a sound. **GOT IT** stops the reminder for her.
 - **Arrival time**: tap **Arrived?** next to her name (or the time, to fix it).
-- **She's taking a break, going home, etc.**: **Take off…** then OFF, CHAMPAGNE, DOING 5 or WENT HOME. **BACK ON** puts her back.
-- **Champagne**: just take her off as **CHAMPAGNE**. Whoever does champagne (a Dance Counter, Floor Host or Manager) fills in the length, price and room.
+- **She's taking a break, going home, etc.: you ask a manager.** Tap **Take off…**, pick how (OFF, CHAMPAGNE, DOING 5, WENT HOME or SKIP ONE ROTATION), **type why** and press **SEND TO A MANAGER**. She stays on until a manager OKs it. Her name shows **⏳ ASKED**, and a bar at the top says **Waiting for a manager** (**Take back** cancels it). Then it says **OK'd by …** (she's off) or **Not OK'd by …** (she stays on): tap **OK**. A girl who left before she was ready: ask to take her off as **WENT HOME**.
+![Waiting for a manager](img/ipad-offask-mom.jpg)
+
+- **BACK ON** puts a girl who's off back on (not a NOT READY girl: that's READY).
+- **Champagne**: ask to take her off as **CHAMPAGNE**. Whoever does champagne (a Dance Counter, Floor Host or Manager) fills in the length, price and room.
 - **Her profile** (real name, phone, notes): **⋯**, then **Profile**.
 - **Notes and going home early**: **⋯**, then **⚠ Notes** or **🏠 Wants to go home early**. See [Notes and going home early](#notes-and-going-home-early).
 
@@ -275,7 +289,7 @@ You sign in as **Dance Counter**. The **Girls** tab is a list with one line per 
 1. **+** under LAP DANCES: one more lap dance.
 2. **+** under VIP SUITES: one more VIP suite. If she's on the rotation, it also takes her off as **DOING 5** (it's counted once).
 3. **Start** under CHAMPAGNE: starts a champagne timer (see below). While it runs, the time left shows there instead.
-4. **Take off…**: OFF, CHAMPAGNE, DOING 5 or WENT HOME. **BACK ON** puts her back.
+4. **Take off…**: OFF, CHAMPAGNE, DOING 5, WENT HOME or SKIP ONE ROTATION. **BACK ON** puts her back. A girl who's **NOT READY** has **READY** instead: press it when she's ready and she goes into the rotation.
 5. The line at the bottom says what you just did: **"✓ AMBER · lap dance +1 · now 4"**. Glance at it to make sure you hit the right girl. It also shows what **anyone else** just did, on another iPad or the DJ screen (**"✓ BELLA · lap dance +1 · now 3 · Jess"**, a girl taken off or put back on, champagne, girls added), on every tab. Tap it to see the last 20.
 
 ![The bar at the bottom](img/ipad-feed.jpg)
@@ -293,6 +307,7 @@ You sign in as **Dance Counter**. The **Girls** tab is a list with one line per 
 - **⋯** on her line: arrival time, profile, notes, going home early, stop her champagne.
 - **⚠ NO VIP** (or any ⚠) on her name is a note from the House Mom or a manager. **🏠 ASKED TO GO** means she asked to go home early. See [Notes and going home early](#notes-and-going-home-early).
 - Like the big tiles better? Tap **▦ Tiles** at the top (and **☰ List** to go back). Each iPad remembers its choice.
+- **📊 Dances** (next to List and Tiles) opens a chart of tonight's dances: lap dances, VIP suites and all dances, per girl here, how many girls haven't danced yet, and a bar for every girl, busiest first. It helps decide when it's time for a special. Tap **📊** again to hide it.
 
 ![The tiles](img/ipad-tiles.jpg)
 
@@ -311,7 +326,7 @@ You sign in as **Dance Counter**. The **Girls** tab is a list with one line per 
 1. Pick the length: 30 minutes up to 6 hours, in half hours.
 2. The price fills in by itself (the club's base price for that length). If she sold it for more, type what she sold it for. It can't be less.
 3. If you're allowed to see the money, it shows underneath how it splits: **Club $… · Girl $…**. Otherwise you just see the price.
-4. **Cash** or **Funny money**.
+4. **Cash**, **Funny money** or **Combo** (a cash box and a funny money box; the price is the two added up).
 5. A room (optional). A full room can't be picked.
 6. **Start timer**. She comes off the rotation as CHAMPAGNE.
 
@@ -320,7 +335,8 @@ You sign in as **Dance Counter**. The **Girls** tab is a list with one line per 
 ![The Champagne tab](img/ipad-champ-tab.jpg)
 
 - **Room…**: move her to another room.
-- **Edit**: fix the length, the price or cash / funny money. Changing the length keeps the start time.
+- **Edit**: fix the length, the price or how it was paid. Changing the length keeps the start time. **Started at** fixes the start time if the timer was started late (or early): her timer then ends that much earlier or later.
+- **+ TIME**: more time sold while her timer runs. Pick how much more, the price and how it was paid. It's another sale (its own price, payment and split, and its own **+ TIME** line in the Tonight list with its own **Edit**); her timer just runs longer.
 - **Stop**: she's done early.
 - When her time is up the timer flashes **TIME UP**. Starting someone new in her room stops her timer.
 
@@ -346,11 +362,12 @@ You sign in as **Floor Host**. You have the same Girls list as the Dance Counter
 
 - Count **lap dances** and **VIP suites** with **+** and **−**.
 - Start, fix and stop **champagne** (see [Champagne](#champagne-dance-counters-floor-hosts-managers)).
-- **Take off…** / **BACK ON**.
+- **Take off…** / **BACK ON**, and **READY** for a girl who's NOT READY.
+- Add a girl as **NOT READY** (**+ ADD GIRLS**): she goes into the rotation when someone presses READY.
 - Move girls in the **MAIN** line on the **Rotation** tab (▲ ▼, NEXT UP, ⤓).
 - **💬 Message DJ**.
 
-You can't add girls, set arrival times or see the money.
+You can't add girls straight into the rotation, set arrival times or see the money.
 
 ---
 
@@ -391,7 +408,11 @@ On an iPad: the **House Fees** tab.
 
 3. **💵 Still owes**: the box at the top lists who has no house fee yet and who hasn't paid. After last call a **💵 STILL OWES** bar shows on the iPads that see house fees, and starting a new night lists them first.
 
-Mark a fee **PAID** when she pays. See [How the money works](#how-the-money-works).
+Mark a fee **PAID** when she pays (tapping **PAID** or **UNPAID** asks "are you sure?" first). The table shows each girl's **Time in**. See [How the money works](#how-the-money-works).
+
+**💵 PAYOUT** (if the Admin turned it on): the unpaid girls as big buttons. Tap a girl: her house fee broken down (base, late, champagne, lap dances, VIP suites) and the total. If something changed since her fee was worked out it says so: **Update her fee**. Then **PAID**.
+
+**Past nights' house fees**: on the DJ computer, **History** tab → **House fees**: mark them all PAID, one PAID, or delete one. On a girl's history, the orange **OWES** is a shortcut.
 
 ### Late fee rules
 
@@ -432,7 +453,11 @@ Or tick exactly what you want on it (arrival time, counts, champagne money, each
 ### Other manager things
 
 - **Messages from the DJ** flash, with a sound, on your iPad or iPhone: **GOT IT** or **REPLY**. When one manager answers, it goes away for all of them.
+- **The House Mom asks to take a girl off**: it flashes, with a sound, on your iPad or iPhone: who asked, the girl, how (OFF, WENT HOME…) and why. **OK** takes her off (it's your change: your UNDO takes it back); **NOT OK** leaves her on. The House Mom sees which. The DJ screen shows her coming off like any change from an iPad (without the reason).
+
+  ![The House Mom asks to take a girl off](img/ipad-offask-mgr.jpg)
 - **Audition from the iPad**: **Rotation** tab → **🎤 + AUDITION**, type her name, then **NEXT UP** or **END OF THE ROTATION**. Added by mistake? **UNDO**.
+- **Specials and features from the iPad**: if the Admin ticks **Features, specials and auditions** for managers (Permissions), the **Rotation** tab also has **★ + SPECIAL** and **🪑 + FEATURE**, the same as on the DJ screen, and the ones placed are listed with **Move**, **Edit** or **✕**.
 - **Print dance sheet** (Manager tab): the paper Dancers Sheet in rotation order.
 - **Champagne rooms** (Manager tab): the rooms and how many girls each holds.
 - **Deleting** a champagne, a house fee or a girl from the roster.
@@ -467,9 +492,9 @@ Tick every job a person does. Someone with two jobs picks one when they sign in.
 | **Admin** | Settings, prices, staff PINs and this computer. Plus everything a manager can do. |
 | **Manager** | Money reports (lap dances & house fee, all fees, or the full report), history, house fees, the dance sheet, champagne rooms, deleting, a new night. Plus everything a Dance Counter can do. |
 | **DJ** | The DJ screen. On an iPad: counts, house fees, moving girls, NEXT and UNDO. |
-| **Floor Host** | Lap dances, VIP suites, champagne, moving girls in the MAIN line, off / back on. No money. |
-| **Dance Counter** | Add girls, arrival times, lap dances, VIP suites, champagne, off / back on, profiles. No house fees. |
-| **House Mom** | Add girls, arrival times, profiles, moving girls in the MAIN line, off / back on. No money. |
+| **Floor Host** | Lap dances, VIP suites, champagne, moving girls in the MAIN line, off / back on, NOT READY and READY. No money. |
+| **Dance Counter** | Add girls, arrival times, lap dances, VIP suites, champagne, off / back on, READY, profiles. No house fees. |
+| **House Mom** | Add girls as NOT READY, arrival times, profiles, moving girls in the MAIN line, asks a manager to take a girl off, back on. No READY. No money. |
 
 That's how the jobs start out. You can change any of it (below).
 
@@ -485,6 +510,7 @@ A PIN is 4 to 8 digits and no two people can have the same one. After 5 wrong PI
 - The **DJ** column is also what the DJ computer can do when nobody has typed a PIN.
 - Things the DJ computer can't run without (NEXT, adding girls, off / back on) ask **"Are you sure?"** before you untick them for the DJ.
 - **Reset to default** puts every job back the way it started.
+- New in 1.9.1: **Taking a girl off needs a manager's OK** (House Mom to start), **OK or turn down requests to take a girl off** (managers), **Tap READY** (everyone but the House Mom), **Add girls as READY**, **Features, specials and auditions** (the DJ to start; tick it for managers to have them on the iPad), and the **Payout screen**.
 
 **One person's exceptions**: **Staff PINs** → **Edit** next to the person → **Permissions for this person…**. For each item pick **As the role**, **Yes** or **No** for just that person (for example: no champagne for one Dance Counter). The staff list shows how many exceptions someone has.
 
@@ -545,7 +571,8 @@ On the DJ computer: **Admin** tab → **Always-on server** → **Turn on…**. W
 - **NEXT, set timer, breaks & last call**: **girls on MAIN after LAST CALL** can be different for each night of the week. Also **the set timer counts songs** (the song count for the DJ, the dressing-room TV and the iPads, off unless you tick it or use the Virtual DJ link) and how long a song is.
 - **This computer**: start Stage Rotation with Windows.
 - **Updates**: see [For Managers](#other-manager-things). Test (beta) versions need the beta PIN and are never installed by themselves; **Back to published version** undoes one.
-- **Running backup** (on the DJ computer): pick a folder and press **Turn on**. Within about 20 seconds of any change, tonight, the roster, staff, settings and every past night are copied there. **Use OneDrive** fills in a OneDrive folder so the cloud always has the latest. Sign-ins are never copied. **Keep that OneDrive folder private** (it has the staff list). **Back up now** copies right away.
+- **Running backup** (on the DJ computer): pick a folder and press **Turn on**. Within about 20 seconds of any change, tonight, the roster, staff, settings and every past night are copied there. **Use OneDrive** or **Use iCloud Drive** fills in that folder so the cloud always has the latest (for iCloud Drive: install iCloud for Windows from the Microsoft Store and sign in with the club's Apple ID). Sign-ins are never copied. **Keep that folder private** (it has the staff list). **Back up now** copies right away.
+- **Screens stay awake** while the rotation is running (from START until the night is over): the DJ computer, the dressing-room TV and the iPads (tap an iPad's screen once after START). After that they sleep as usual.
 
 ![Running backup](img/admin-backup.jpg)
 
@@ -574,7 +601,9 @@ On the DJ computer: **Admin** tab → **Always-on server** → **Turn on…**. W
 
 ## Something's wrong
 
-**I pressed the wrong thing.** On the DJ screen: **UNDO**. On an iPad: tap **−** for a count, **BACK ON** for a girl taken off; for anything else ask the DJ to UNDO.
+**I pressed the wrong thing.** On the DJ screen: **UNDO**. On an iPad: tap **−** for a count, **BACK ON** for a girl taken off; for anything else **UNDO** on your Rotation tab if you have it (it takes back your own change), or ask the DJ.
+
+**AUTO NEXT didn't press NEXT.** It presses NEXT only when the next song starts after her last song and nobody has pressed NEXT yet. If someone pressed NEXT during her last song or the mix, it had nothing to do. Check that the button under the timer says **AUTO NEXT: ON**, not PAUSED.
 
 **A red bar says "Lost connection" or "Reconnecting…".** Wait a few seconds; it fixes itself. Tap **Tap to reconnect**. On the DJ screen, if it stays, Stage Rotation may have closed: open it again from the desktop. Nothing is lost; it picks up exactly where it was.
 
@@ -600,4 +629,4 @@ On the DJ computer: **Admin** tab → **Always-on server** → **Turn on…**. W
 
 ---
 
-*Stage Rotation 1.9 · This manual: [github.com/fivealarmtech/rotation-releases/blob/main/manual/README.md](https://github.com/fivealarmtech/rotation-releases/blob/main/manual/README.md)*
+*Stage Rotation 1.9.1 · This manual: [github.com/fivealarmtech/rotation-releases/blob/main/manual/README.md](https://github.com/fivealarmtech/rotation-releases/blob/main/manual/README.md)*
