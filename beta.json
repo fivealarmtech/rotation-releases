@@ -1,6 +1,6 @@
 {
-  "version": "1.9.1-beta.9",
-  "notes": "1.9.1 beta 9:\n- The House Mom asks a manager to take a girl off: she types why, and a manager OKs it (or not) on an iPad or iPhone. Admin > Permissions decides who asks and who OKs.\n- The House Mom adds girls NOT READY only; a manager, the DJ, Floor Host or Dance Counter taps READY.\n- No STILL NOT READY pop-up on the DJ screen (the House Mom's iPad has it), and no stray \"Off\" next to iPads connected.\n- Champagne + TIME: the DJ screen just says \"Champagne extended\" (no price).\n- iPad Girls tab: Dances chart. Champagne Edit: change the start time.\n- The log says who pressed NEXT, and why AUTO NEXT held off if it does.",
+  "version": "1.9.2-beta.1",
+  "notes": "1.9.2 beta 1 (beta 9 plus the panic buttons):\n- A panic button pressed in a room or booth: every iPad, iPhone and the DJ screen go red and show the club's floor plan with that room or booth flashing, plus a siren. I'M ON MY WAY stops the siren and turns it orange; ALL CLEAR (on a screen, or the wireless all-clear button) takes it off everywhere.\n- Set up once on the DJ computer: plug in the USB radio and install its driver with Zadig, unzip rtl_433 into Downloads, then Admin > Panic buttons > Import panic-buttons.json, tick Listen for the panic buttons, SAVE PANIC BUTTONS. The ReadMe has the steps.\n- Optional: alarms on the dressing-room TV too; no siren on the DJ computer.\n- Everything else is exactly beta 9.",
   "exe": "beta/StageRotation.exe",
-  "sha256": "26cd237b297636d8be52db855038edcfcc862d199b84fa5abdf60a8aebd3680c"
+  "sha256": "0cf1b911efc9e038e93d7d01c5a9c90fc9076bc173d161d31515f20aa2e8d1a3"
 }
