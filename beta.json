@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0-beta.1",
-  "notes": "2.0 beta 1 (1.9.2 beta 1 with the panic buttons, plus):\n- 📺 TVs: the club's floor plan with every TV and projector on the DJ screen and managers' iPads. Tap a TV to pick what it shows (video matrix) or turn it on/off; Rokus get channels and a remote; scenes (Opening, Closing) in one tap.\n- Vizio TVs: Admin > TVs: Power 'it's a Vizio TV', Pair, type the PIN the TV shows. Set each Vizio's Power Mode to Quick Start.\n- Receipt printer (Epson on the network): champagne slips, house fee receipts, end-of-night summary.\n- Secure address (rotation.sugarshack.com) and alerts on locked iPads and iPhones.\n- Everything starts off: nothing changes until the Admin sets it up. Back to published version goes to beta 9.",
+  "version": "1.9.3-beta.1",
+  "notes": "1.9.3 beta 1 (1.9.2 beta 1 with the panic buttons, plus the staff notes):\n- Master list on the Manager tab: tonight's base rotation from the girl it started with, who's on stage, girls off in their spot.\n- House Fees: how many entertainers are here tonight.\n- Dressing-room screen: songs until each girl is on stage, next to her name.\n- Last call asks how many girls; once it's called or going, LAST CALL again changes it (one more, fewer, or 2 FOR 1 NEXT).\n- iPad: the tab bar stays under the header when scrolling.\n- Back to published version goes to beta 9.",
   "exe": "beta/StageRotation.exe",
-  "sha256": "d22d117c49b0ef10794d9cc2ce0d9e0a9d03d7fa571c8a93cf9cff062f47f6d0"
+  "sha256": "e4f32e80c675c94901b17cc7b87b5e77222500e3a157493923a6e94850aaef6b"
 }
