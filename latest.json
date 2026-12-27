@@ -1,6 +1,6 @@
 {
-  "version": "1.9.1-beta.9",
-  "notes": "1.9.1 (beta 9, tested at the club). New since beta 3:\n- House Mom: asks a manager to take a girl off (she types why; a manager OKs it on an iPad or iPhone), and adds girls NOT READY only (a manager, the DJ, Floor Host or Dance Counter taps READY). Admin > Permissions decides who.\n- UNDO is per person (an Admin's UNDO picks from a list). SKIP ONE ROTATION on every Take off.\n- iPad: Payout screen for house fees, Dances chart on the Girls tab, change a champagne's start time, + SPECIAL / + FEATURE / + AUDITION on the Rotation tab.\n- Screens stay awake while the rotation runs. Past nights' house fees (History tab). Backup to iCloud Drive.\n- DJ screen: no STILL NOT READY pop-up, \"Champagne extended\" without the price.\n- The log says who pressed NEXT, and why AUTO NEXT held off if it does.",
+  "version": "1.9.4-beta.1",
+  "notes": "1.9.4 (beta 1, OKd for everyone). New since beta 9:\n- The dancer schedule: Manager tab > OPEN THE SCHEDULE. Tap a night for 7 PM or 9 PM; when each girl can work; FILL IN, COPY LAST WEEK, PRINT. The iPads show who's on the schedule and not here yet (HERE adds her NOT READY); late fees count from her own start; her history shows the nights she didn't come.\n- Master list on the Manager tab. House Fees shows how many entertainers are here.\n- Dressing-room screen: songs until each girl is on stage.\n- Last call asks how many girls, and can be changed once it's going (one more, fewer, 2 FOR 1 NEXT).\n- iPad: the tab bar stays under the header when scrolling.\n- Panic buttons (set up under Admin > Panic buttons): the alarm shows the floor plan on every iPad, iPhone and the DJ screen.",
   "exe": "StageRotation.exe",
-  "sha256": "26cd237b297636d8be52db855038edcfcc862d199b84fa5abdf60a8aebd3680c"
+  "sha256": "4e42ffdf6c1ac11e47dc3ef9630424f63bd9eb5c37541aafeace87eb7950bbb8"
 }
