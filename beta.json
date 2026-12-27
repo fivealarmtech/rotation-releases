@@ -1,6 +1,6 @@
 {
-  "version": "1.9.3-beta.1",
-  "notes": "1.9.3 beta 1 (1.9.2 beta 1 with the panic buttons, plus the staff notes):\n- Master list on the Manager tab: tonight's base rotation from the girl it started with, who's on stage, girls off in their spot.\n- House Fees: how many entertainers are here tonight.\n- Dressing-room screen: songs until each girl is on stage, next to her name.\n- Last call asks how many girls; once it's called or going, LAST CALL again changes it (one more, fewer, or 2 FOR 1 NEXT).\n- iPad: the tab bar stays under the header when scrolling.\n- Back to published version goes to beta 9.",
+  "version": "1.9.4-beta.1",
+  "notes": "1.9.4 beta 1 (1.9.3 beta 1 plus the dancer schedule):\n- Manager tab > OPEN THE SCHEDULE: a week, a row per girl. Tap a night for 7 PM, again for 9 PM, again for off.\n- Tap a girl's name for when she can work (days, usual start, a note). FILL IN puts every girl on her nights; COPY LAST WEEK; PRINT.\n- iPads and iPhones: who's on the schedule and not here yet (LATE past her start); HERE adds her NOT READY.\n- + ADD GIRLS lists tonight's scheduled girls first.\n- Late fees count from each girl's own start.\n- Her history shows the nights she didn't come.\n- Back to published version goes to beta 9.",
   "exe": "beta/StageRotation.exe",
-  "sha256": "e4f32e80c675c94901b17cc7b87b5e77222500e3a157493923a6e94850aaef6b"
+  "sha256": "4e42ffdf6c1ac11e47dc3ef9630424f63bd9eb5c37541aafeace87eb7950bbb8"
 }
