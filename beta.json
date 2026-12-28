@@ -1,6 +1,6 @@
 {
-  "version": "1.9.5-beta.1",
-  "notes": "1.9.5 beta 1 (1.9.4 plus the girls' schedule on the club's website):\n- Each girl goes to the website's /schedule page, types her own code, and sees only her nights this week and next.\n- She can ask to work a night (7 PM or 9 PM) or say she can't make one. Requests show at the top of the schedule with YES and NO; she sees the answer on her page.\n- Her code: tap her name on the schedule. TEXT IT TO HER, or NEW CODE if she loses it.\n- Setting it up once: the website person installs the Sugar Shack Schedule plugin and gives you its key; then Admin tab > Website.\n- The website gets stage names and nights only, never real names, phone numbers or money.\n- iPad and iPhone: the bar at the bottom stays put, hides while typing or zoomed, and nothing jumps when it appears.\n- Back to published version goes to 1.9.4.",
+  "version": "1.9.5-beta.2",
+  "notes": "1.9.5 beta 2 (beta 1 with the week starting on Sunday):\n- The week runs Sunday to Saturday: the schedule (OPEN THE SCHEDULE), the girls' website page and the week report.\n- Day lists start with Sunday too (when a girl can work, late fee rules, base fee and last call per night).\n- Nights already on the schedule stay on the same dates.\n- Everything in beta 1: the girls' schedule on the club's website, and the iPad bottom bar fix.\n- Back to published version goes to 1.9.4.",
   "exe": "beta/StageRotation.exe",
-  "sha256": "0a557215b53950aa0cebcd7c0b60cc4168fc5fdcb0ea33c4bba7ce3cadda9698"
+  "sha256": "02ba8ac53bf3d7e36279d426b631e7499f316fa96fecef1953d5543dde8e97ae"
 }
