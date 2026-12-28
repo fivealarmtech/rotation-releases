@@ -1,6 +1,6 @@
 {
-  "version": "1.9.5-beta.2",
-  "notes": "1.9.5 beta 2 (beta 1 with the week starting on Sunday):\n- The week runs Sunday to Saturday: the schedule (OPEN THE SCHEDULE), the girls' website page and the week report.\n- Day lists start with Sunday too (when a girl can work, late fee rules, base fee and last call per night).\n- Nights already on the schedule stay on the same dates.\n- Everything in beta 1: the girls' schedule on the club's website, and the iPad bottom bar fix.\n- Back to published version goes to 1.9.4.",
+  "version": "1.9.5-beta.3",
+  "notes": "1.9.5 beta 3 (beta 2 plus SCHEDULE on House Fees; the website shows nights only):\n- House Fees: a SCHEDULE button on each girl's row, in her house fee and on the Payout screen. Tap her nights this week and next (7 PM, 9 PM, off) and set when she can work. It saves as you tap.\n- Managers and the DJ have it to start (Admin tab > Permissions: SCHEDULE button on House Fees).\n- The website's /schedule page only shows each girl her nights; she can't ask for nights there. It needs the new plugin (sugarshack-schedule.zip 1.1.0); Admin tab > Website says if the site still has the first one.\n- The week starts on Sunday (beta 2).\n- Back to published version goes to 1.9.4.",
   "exe": "beta/StageRotation.exe",
-  "sha256": "02ba8ac53bf3d7e36279d426b631e7499f316fa96fecef1953d5543dde8e97ae"
+  "sha256": "ff1388e2675d4bb0777b7432375f20d7749e7843e5133b570f9d0771381b98d4"
 }
